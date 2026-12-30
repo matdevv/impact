@@ -1,0 +1,23 @@
+{
+ "name": "stickman-fighter",
+ "version": "0.11.1",
+ "file": "stickman-fighter-update-0.11.1.zip",
+ "size": 16883741,
+ "sha256": "7cd2b06bc6fb78209def0c7f2f83348303619efa2df89f4a13a966b1441b6ddf",
+ "notes": [
+  "Beta: tested a little, not a lot. Tell me what breaks",
+  "Q near your foe takes you right next to them again, with no direction key. With a key held another way it is a plain dash",
+  "Hold Q for about a second to leap to a foe in another world, with a crater where you take off",
+  "When the game says somebody is coming, tap F just in time: you catch them and slam them into the ground",
+  "Every hit makes the next one throw farther, and big hits can send you into another world. The computer steps back after a combo and fights with fewer, heavier hits",
+  "After a hard landing fighters show the impact, and then get up",
+  "The picture goes much farther out before the two of you count as apart",
+  "The first awakening is easy to see: hair and clothes stand up in the fighter's own fire",
+  "When a lot is going on, the effects give way around the fighters",
+  "Noon, Kairo, Tesk, Skarn, Mortar and Vex are redrawn, and so are the sparks, cracks and flames that all fighters share. The others follow",
+  "Tack's ult works as it should",
+  "New: a Dummy to practise on, weak and slow",
+  "Faster: places are built in about half the time, and trips to another place online wait less",
+  "To play each other online, both players need 0.11.1"
+ ]
+}
