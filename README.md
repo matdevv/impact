@@ -8,7 +8,7 @@ Two stickmen, one city, and nothing in it stays standing. Impact is a side-on fi
 
 Free, for Windows 10 and 11. You need no account.
 
-Open it. It fetches the newest version of the game by itself, about 17 MB, and then you press **Play**. Later it tells you when there is a new version, and **Update** gets it. **Go back** returns you to the version before. Your settings and records stay.
+Open it. It fetches the newest version of the game by itself, about 21 MB, and then you press **Play**. Later it tells you when there is a new version, and **Update** gets it. **Go back** returns you to the version before. Your settings and records stay.
 
 **Windows may warn you.** The launcher is not signed, so Windows does not know who made it. In the blue window, press **More info**, then **Run anyway**. Only do that with a copy from this page. If Windows 11 blocks it with no such choice, that PC only allows signed programs.
 

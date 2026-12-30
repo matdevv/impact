@@ -1,23 +1,21 @@
 {
  "name": "stickman-fighter",
- "version": "0.11.1",
- "file": "stickman-fighter-update-0.11.1.zip",
- "size": 16883741,
- "sha256": "7cd2b06bc6fb78209def0c7f2f83348303619efa2df89f4a13a966b1441b6ddf",
+ "version": "0.11.2",
+ "file": "stickman-fighter-update-0.11.2.zip",
+ "size": 20471845,
+ "sha256": "5655f77c799f59263765183b0883d261ac1abd1bfd391827e65310f8aca37725",
  "notes": [
   "Beta: tested a little, not a lot. Tell me what breaks",
-  "Q near your foe takes you right next to them again, with no direction key. With a key held another way it is a plain dash",
-  "Hold Q for about a second to leap to a foe in another world, with a crater where you take off",
-  "When the game says somebody is coming, tap F just in time: you catch them and slam them into the ground",
-  "Every hit makes the next one throw farther, and big hits can send you into another world. The computer steps back after a combo and fights with fewer, heavier hits",
-  "After a hard landing fighters show the impact, and then get up",
-  "The picture goes much farther out before the two of you count as apart",
-  "The first awakening is easy to see: hair and clothes stand up in the fighter's own fire",
-  "When a lot is going on, the effects give way around the fighters",
-  "Noon, Kairo, Tesk, Skarn, Mortar and Vex are redrawn, and so are the sparks, cracks and flames that all fighters share. The others follow",
-  "Tack's ult works as it should",
-  "New: a Dummy to practise on, weak and slow",
-  "Faster: places are built in about half the time, and trips to another place online wait less",
-  "To play each other online, both players need 0.11.1"
+  "Five new fighters: Pall, Suture, Choir, Vacancy and Bounce, each with three forms and an ult",
+  "Pall, the Undertaker: fights with an enormous coffin, sends it down the street and hauls it home",
+  "Suture, the Surgeon: opens the street under you and sews it shut, and borrows a lung, an arm or a heart",
+  "Choir, the Many: steps out of one robe as bodies of their own, and calls them home to grow into a giant",
+  "Vacancy, the Landlord: has the real houses of the street push, throw, walk and fall on you",
+  "Bounce, the Rubberman: comes off every wall, faster each time, and whoever he throws bounces too",
+  "Every place is far taller, with towers, cliffs and caves to climb and to fall through. It takes a real throw to leave one",
+  "Every fighter has their own style of effects back: nobody but Pane breaks like glass",
+  "The book of moves explains the five new ones. Their strength is only roughly set so far",
+  "Updates need no GitHub login any more",
+  "To play each other online, both players need 0.11.2"
  ]
 }
