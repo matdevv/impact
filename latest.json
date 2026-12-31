@@ -1,20 +1,15 @@
 {
  "name": "stickman-fighter",
- "version": "0.11.3",
- "file": "stickman-fighter-update-0.11.3.zip",
- "size": 20976360,
- "sha256": "6681b717328b1f16dc7684133c23b0426d1eceb8d6192298a491a49f0ffeb4e0",
+ "version": "0.11.4",
+ "file": "stickman-fighter-update-0.11.4.zip",
+ "size": 21016019,
+ "sha256": "22a13ed1745b5b5cd79fe336a33d422f73d71a09136910e0ad1570a52e56109f",
  "notes": [
   "Beta: tested a little, not a lot. Tell me what breaks",
-  "Awakened forms are smaller, the final ones most of all, and reach less far for it: somebody small can fight them now",
-  "Fly into somebody and they are sent flying, too",
-  "Q with no direction key takes you to a foe who is close, again. With a key held it goes where you point",
-  "Whoever is hit flies the way the blow went. Down and to the side ends in the ground there",
-  "The crater of a great fall lies around whoever fell",
-  "The older fighters have more to see in their moves, each in their own style",
-  "Tesk's lightning, rails and ball can be seen again. In 0.11.2 they hit, but nobody could see them",
-  "Bounce's full R downward finds the foe. On high roofs the ults of Hollow and Mortar and the houses of Vacancy and Bounce start where the fight is",
-  "The book of moves has numbers for Pall, Suture, Choir, Vacancy and Bounce",
-  "To play each other online, both players need 0.11.3"
+  "You always see your fighter: when much is going on, effects let both fighters through close around them. Farther out they are as huge as before",
+  "In the thick of it your fighter gets a pale line round them in their own colour, and the foe a dark one",
+  "A small triangle over your head, and a smaller diamond over the foe. You can turn them off: Settings, Display, Marks over fighters",
+  "Two letters of the made-up writing on signs are drawn anew",
+  "To play each other online, both players need 0.11.4"
  ]
 }
