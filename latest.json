@@ -1,15 +1,24 @@
 {
  "name": "stickman-fighter",
- "version": "0.11.4",
- "file": "stickman-fighter-update-0.11.4.zip",
- "size": 21016019,
- "sha256": "22a13ed1745b5b5cd79fe336a33d422f73d71a09136910e0ad1570a52e56109f",
+ "version": "0.12.0",
+ "file": "stickman-fighter-update-0.12.0.zip",
+ "size": 23706752,
+ "sha256": "062fde985970e5f665d5404647e1aa7bd24b0ae3ad4006ba67b407aec0222b23",
  "notes": [
   "Beta: tested a little, not a lot. Tell me what breaks",
-  "You always see your fighter: when much is going on, effects let both fighters through close around them. Farther out they are as huge as before",
-  "In the thick of it your fighter gets a pale line round them in their own colour, and the foe a dark one",
-  "A small triangle over your head, and a smaller diamond over the foe. You can turn them off: Settings, Display, Marks over fighters",
-  "Two letters of the made-up writing on signs are drawn anew",
-  "To play each other online, both players need 0.11.4"
+  "Real planets: every fight has five of them, each with places side by side, an underground and a core. Through the core you come out on the far side",
+  "The map at the top is new: on a planet it shows what lies left, right and below you, and in orbit the planets you can fly down to",
+  "New places on the Pale Moon, Carmine, the Frost Giant, the Hive and Vitra",
+  "Break the core of a planet and it blows up. You have thirty seconds: the columns of light lead out",
+  "Fly up out of orbit into deep space. It is pitch black, only attacks give light, and something lives there",
+  "A full R along the ground on a worn foe sends them right round the planet. Hit them when they come back",
+  "Two great blows that meet lock into a clash. Press on the beat to win it",
+  "Hit hard and often enough and the sky breaks: another world hangs behind it, and you can fall up into it",
+  "Three giants sleep in the Desert, under the Oil Rigs and in the Hive. Enough havoc wakes them",
+  "Strange things happen now and then. Nobody explains them. You can turn them off: Settings, Gameplay, Strange things",
+  "At the end of a fight the newspaper shows its best moment",
+  "Fight in flight, as a trial: Settings, Gameplay. It is off unless you turn it on",
+  "The game shows its menu much sooner after you start it",
+  "To play each other online, both players need 0.12.0"
  ]
 }
