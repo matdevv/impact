@@ -1,17 +1,13 @@
 {
  "name": "stickman-fighter",
- "version": "0.12.1",
- "file": "stickman-fighter-update-0.12.1.zip",
- "size": 23685046,
- "sha256": "2b6f05ba276736073ec58900c5471da8ec605e33d08d5d1e80e31bdd01192c3a",
+ "version": "0.12.2",
+ "file": "stickman-fighter-update-0.12.2.zip",
+ "size": 23702629,
+ "sha256": "63a9d2c1d542ebcdad01ee7a21c685ea3948e3b54e21b12f39a52481178aa242",
  "notes": [
-  "A dash down out of orbit lands on the planet right under you, wherever the other one is. The same goes for dives, falls and hits. Q with no direction still goes after them",
-  "The marker on the map at the top is where you really are: it follows the shape of the planet and glides through the layers without jumps",
-  "Deep space: no more pictures jumping at you. A small flash lights up beside you, and it is right behind you",
-  "New setting: aim a held R with the mouse or with WASD. Only the one you choose counts now, so WASD no longer pulls it away from the mouse. Settings, Gameplay",
-  "The crack in the sky keeps its size when the picture zooms",
-  "The pieces of a planet that breaks are drawn anew",
-  "Text no longer lies on other text while you fly: the distance to your foe stays beside the small picture, and warnings go below the title in the middle",
-  "To play each other online, both players need 0.12.1"
+  "Flying to somebody in another world is one flight now: you keep your full speed when you enter it and only get faster up to the blow. The picture stays with you the whole way",
+  "The marker on the map at the top stays right over where you are while you fly to somebody. It no longer runs up and round while the planet turns",
+  "When somebody splits the universe, a large sign says who did it, which world hangs above you and how to get in. A small sign on the hole shows how long it stays open",
+  "To play each other online, both players need 0.12.2"
  ]
 }
